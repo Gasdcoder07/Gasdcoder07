@@ -1,26 +1,69 @@
-<h1 align="center">Hi, i'm Greco Serna</h1>
-<h3 align="center">A passionate programming student focused on backend development.</h3>
+<h1 align="center">Hi, I'm Greco Serna 👋</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gasdcoder07" alt="gasdcoder07" /></a> </p>
-
-- 🔭 I’m currently working on [ManzaLife](https://github.com/Gasdcoder07/ManzaLife)
-
-- 🌱 I’m currently learning **[Django, React, Tailwind, Java]**
-
-- 📫 How to reach me **gserna@ucol.mx**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/greco alejandro serna díaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="greco alejandro serna díaz" height="30" width="40" /></a>
-<a href="https://instagram.com/greqo.sd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="greqo.sd" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/gasdcoder07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="gasdcoder07" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=gasdcoder07&theme=dracula&no-frame=true&column=7" alt="trophies" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<h3 align="center">Student & Problem Solver | Algorithmic Thinker</h3>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gasdcoder07&show_icons=true&locale=en&layout=compact" alt="gasdcoder07" /></p>
+<p align="center">
+  Soy un estudiante de programación apasionado por la <b>resolución de problemas complejos</b> y el diseño de algoritmos eficientes. Más que definirme por el frontend o el backend, disfruto descifrar la lógica detrás de cada reto técnico. Utilizo un stack versátil que combina el control de bajo nivel con <b>C</b>, la potencia de <b>Python/Django</b> y el dinamismo de <b>React</b>.
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gasdcoder07&show_icons=true&locale=en" alt="gasdcoder07" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gasdcoder07&" alt="gasdcoder07" /></p>
+### 🚀 Proyectos Actuales
+- 🔭 **[ManzaLife](https://github.com/Gasdcoder07/ManzaLife):** Difusión de sitios turísticos en Manzanillo, Colima.
+- 🎮 **Animal Rescue:** Un videojuego con estética pixel art enfocado en la resolución de problemas lógicos.
+- 🌱 Aprendiendo profundamente: **Django, React, Tailwind y Java.**
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<table>
+  <tr>
+    <td align="center" width="300"><b>Lógica y Rendimiento</b></td>
+    <td align="center" width="300"><b>Web & Backend</b></td>
+    <td align="center" width="300"><b>Herramientas & Entorno</b></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="30" height="30"/>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="30" height="30"/>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="30" height="30"/>
+    </td>
+    <td align="center">
+      <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="30" height="30"/>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="30" height="30"/>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="30" height="30"/>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="30" height="30"/>
+      <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="30" height="30"/>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/neovim/neovim-original.svg" width="30" height="30"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=gasdcoder07&show_icons=true&locale=en&layout=compact&theme=dracula" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=gasdcoder07&show_icons=true&locale=en&theme=dracula" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gasdcoder07&theme=dracula" alt="streak stats" />
+</p>
+
+---
+
+### 📬 Connect with me
+<p align="left">
+  <a href="https://linkedin.com/in/greco-alejandro-serna-díaz" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/greqo.sd" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.leetcode.com/gasdcoder07" target="blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="mailto:gserna@ucol.mx"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
