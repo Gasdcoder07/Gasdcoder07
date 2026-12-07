@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="180" viewBox="0 0 495 180" role="img" aria-label="LeetCode">
+  <rect x="0.75" y="0.75" width="493.5" height="178.5" rx="14" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="26" y="40" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#45D6A0" letter-spacing="1.2">LEETCODE</text>
+  <circle cx="96" cy="108" r="46" fill="none" stroke="#30363D" stroke-width="7"/>
+  <circle cx="96" cy="108" r="46" fill="none" stroke="#45D6A0" stroke-width="7" stroke-linecap="round"
+    stroke-dasharray="4.00 289.03" transform="rotate(-90 96 108)"/>
+  <text x="96" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#E6EDF3">46</text>
+  <text x="96" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8B949E">solved</text>
+  <text x="190" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#C9D1D9">Easy</text>
+  <text x="460" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#8B949E">40/979</text>
+  <rect x="190" y="83" width="270" height="5" rx="2.5" fill="#30363D"/>
+  <rect x="190" y="83" width="11.03" height="5" rx="2.5" fill="#45D6A0"/>
+  <text x="190" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#C9D1D9">Medium</text>
+  <text x="460" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#8B949E">6/2,160</text>
+  <rect x="190" y="113" width="270" height="5" rx="2.5" fill="#30363D"/>
+  <rect x="190" y="113" width="4.00" height="5" rx="2.5" fill="#2FB383"/>
+  <text x="190" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#C9D1D9">Hard</text>
+  <text x="460" y="136" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#8B949E">0/998</text>
+  <rect x="190" y="143" width="270" height="5" rx="2.5" fill="#30363D"/>
+  <rect x="190" y="143" width="0.00" height="5" rx="2.5" fill="#208A63"/>
+  <text x="190" y="162" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#8B949E">acceptance rate <tspan fill="#45D6A0">53.8%</tspan></text>
+</svg>

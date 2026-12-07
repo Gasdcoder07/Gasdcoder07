@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="210" viewBox="0 0 495 210" role="img" aria-label="Top languages">
+  <rect x="0.75" y="0.75" width="493.5" height="208.5" rx="14" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="26" y="40" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#45D6A0" letter-spacing="1.2">TOP LANGUAGES</text>
+  <clipPath id="bar"><rect x="26" y="62" width="443" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#bar)"><rect x="26.00" y="62" width="317.86" height="10" fill="#45D6A0"/><rect x="345.86" y="62" width="58.47" height="10" fill="#7EE6BF"/><rect x="406.33" y="62" width="47.38" height="10" fill="#2FB383"/><rect x="455.70" y="62" width="9.69" height="10" fill="#B6F2DA"/><rect x="467.40" y="62" width="1.00" height="10" fill="#208A63"/><rect x="468.50" y="62" width="1.00" height="10" fill="#176548"/></g>
+  <circle cx="32" cy="103" r="6" fill="#45D6A0"/>
+  <text x="48" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#C9D1D9">TypeScript</text>
+  <text x="226" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#8B949E">72.2%</text>
+  <circle cx="262" cy="103" r="6" fill="#7EE6BF"/>
+  <text x="278" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#C9D1D9">Rust</text>
+  <text x="456" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#8B949E">13.6%</text>
+  <circle cx="32" cy="135" r="6" fill="#2FB383"/>
+  <text x="48" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#C9D1D9">JavaScript</text>
+  <text x="226" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#8B949E">11.1%</text>
+  <circle cx="262" cy="135" r="6" fill="#B6F2DA"/>
+  <text x="278" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#C9D1D9">Python</text>
+  <text x="456" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#8B949E">2.6%</text>
+  <circle cx="32" cy="167" r="6" fill="#208A63"/>
+  <text x="48" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#C9D1D9">Slint</text>
+  <text x="226" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#8B949E">0.2%</text>
+  <circle cx="262" cy="167" r="6" fill="#176548"/>
+  <text x="278" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#C9D1D9">C</text>
+  <text x="456" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#8B949E">0.1%</text>
+</svg>
